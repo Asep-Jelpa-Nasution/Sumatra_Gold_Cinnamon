@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
@@ -12,7 +13,10 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Sumatra Gold Cinnamon — Premium Grade AA Cinnamon Sticks",
   description:
-    "Export-grade AA cinnamon sticks from the highlands of Sumatra. 100% organic, hand-harvested, certified.",
+    "Discover Indonesian cinnamon from Sumatra. Explore cinnamon products, specifications, and business inquiries with Sumatra Gold Cinnamon.",
+  verification: {
+    google: "lbnYKoUVQWoyL2y9VqZ5s3lxdaBIYn3gIeNHFtEEUxU",
+  },
 };
 
 export default function RootLayout({
